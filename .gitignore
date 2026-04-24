@@ -1,0 +1,17 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Temp files
+*.tmp
+*.bak
+*.log
+
+# VMware
+*.vmx.lck
+*.nvram
+*.vmsd
